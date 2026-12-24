@@ -66,21 +66,21 @@ text, tspan {white-space: pre;}
 <text x="866" y="50" fill="#c9d1d9">
 <tspan x="866" y="50">Ben@Newton</tspan> -------------------------------------------------------
 <tspan x="866" y="80">. <tspan class="key">Host</tspan>.<tspan class="key">System</tspan>:</tspan><tspan>           </tspan><tspan class="value">Synechron</tspan>
-<tspan x="866" y="110">. <tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:</tspan><tspan> </tspan><tspan class="value">Python, Terraform, Java, TypeScript</tspan>
-<tspan x="866" y="140">. <tspan class="key">Languages</tspan>.<tspan class="key">Other</tspan>:</tspan><tspan>       </tspan><tspan class="value">JSON, YAML, Markdown, Bash, zsh, PoSH</tspan>
+<tspan x="866" y="110">. <tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:</tspan><tspan> </tspan><tspan class="value">Python, Terraform, Java, TypeScript, Rust</tspan>
+<tspan x="866" y="140">. <tspan class="key">Languages</tspan>.<tspan class="key">Other</tspan>:</tspan><tspan>       </tspan><tspan class="value">JSON, YAML, Markdown, Bash, Helm, PoSH</tspan>
 <tspan x="866" y="200">. <tspan class="key">Interests</tspan>.<tspan class="key">Software</tspan>:</tspan><tspan>    </tspan><tspan class="value">Agentic Developement, loop engineering,</tspan>
 <tspan x="866" y="230" class="cc">.....................</tspan><tspan>    </tspan><tspan class="value">tooling, API, Supply Chain, Observability,</tspan>
 <tspan x="866" y="260" class="cc">.....................</tspan><tspan>    </tspan><tspan class="value">full stack, trading, time, IaC, Management</tspan>
-<tspan x="866" y="290">. <tspan class="key">Interests</tspan>.<tspan class="key">Homeware</tspan>:</tspan><tspan>    </tspan><tspan class="value">Family, Rugby Coach, Cycle Crit racer, dog</tspan>
+<tspan x="866" y="290">. <tspan class="key">Interests</tspan>.<tspan class="key">Homeware</tspan>:</tspan><tspan>    </tspan><tspan class="value">Family, Rugby Coach, Cycle Crit racer, k9</tspan>
 <tspan x="866" y="320">. <tspan class="key">Interests</tspan>.<tspan class="key">Blog</tspan>:</tspan><tspan>        </tspan><a href="https://www.advancingengineering.dev/" target="_blank"><tspan class="value">www.advancingengineering.dev/</tspan></a>
 <tspan x="866" y="380">- Contact</tspan> --------------------------------------------------------
 <tspan x="866" y="410">. <tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:</tspan><tspan>        </tspan><a href="mailto:ben.m.newton+githubreadme@gmail.com" target="_blank"><tspan class="value">ben.m.newton+githubreadme@gmail.com</tspan></a>
 <tspan x="866" y="440">. <tspan class="key">Linnkedin</tspan>:</tspan><tspan>             </tspan><a href="https://www.linkedin.com/in/benmnewton/" target="_blank"><tspan class="value">www.linkedin.com/in/benmnewton/</tspan></a>
 <tspan x="866" y="500">- GitHub and GitLab Stats</tspan> ----------------------------------------
-<tspan x="866" y="530">. <tspan class="key">Repos</tspan>.<tspan class="key">owned</tspan>:</tspan><tspan class="value">                78</tspan>
-<tspan x="866" y="560">. <tspan class="key">Repos</tspan>.<tspan class="key">contributed</tspan>:</tspan><tspan class="value">         482</tspan>
-<tspan x="866" y="590">. <tspan class="key">Stars</tspan>:</tspan><tspan class="value">                     341</tspan>
-<tspan x="866" y="620">. <tspan class="key">Commits</tspan>:</tspan><tspan class="value">                 4,801</tspan>
-<tspan x="866" y="650">. <tspan class="key">Lines of Code</tspan>:</tspan><tspan class="value">         230,313</tspan>
+<tspan x="866" y="530">. <tspan class="key">Repos</tspan>.<tspan class="key">owned</tspan>:</tspan><tspan class="value">               156</tspan>
+<tspan x="866" y="560">. <tspan class="key">Repos</tspan>.<tspan class="key">contributed</tspan>:</tspan><tspan class="value">         964</tspan>
+<tspan x="866" y="590">. <tspan class="key">Stars</tspan>:</tspan><tspan class="value">                     682</tspan>
+<tspan x="866" y="620">. <tspan class="key">Commits</tspan>:</tspan><tspan class="value">                 9,602</tspan>
+<tspan x="866" y="650">. <tspan class="key">Lines of Code</tspan>:</tspan><tspan class="value">         460,626</tspan>
 </text>
 </svg>
