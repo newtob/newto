@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1546px" height="950px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1600px" height="950px" font-size="16px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
@@ -13,7 +13,7 @@ size-adjust: 109%;
 .cc {fill: #57606a;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="1546px" height="950px" fill="#f6f8fa"/>
+<rect width="1600px" height="950px" fill="#f6f8fa"/>
 
 <text x="15" y="30" fill="#24292f" class="ascii">
 <tspan x="15" y="30">========-----====--:::::::::--==+++*#%@@@@@@@@@@@@@@@@@#+--=++==--------</tspan>
@@ -65,7 +65,7 @@ text, tspan {white-space: pre;}
 
 <text x="866" y="50" fill="#24292f">
 <tspan x="866" y="50">Ben@Newton</tspan> -------------------------------------------------------
-<tspan x="866" y="80">. <tspan class="key">Host</tspan>.<tspan class="key">System</tspan>:</tspan><tspan>           </tspan><tspan class="value">Synechron</tspan>
+<tspan x="866" y="80">. <tspan class="key">Host</tspan>.<tspan class="key">System</tspan>:</tspan><tspan>           </tspan><tspan class="value">Synechron, Nomad Neuro, The Roughley Trust, OC</tspan>
 <tspan x="866" y="110">. <tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:</tspan><tspan> </tspan><tspan class="value">Python, Terraform, Java, TypeScript, Rust</tspan>
 <tspan x="866" y="140">. <tspan class="key">Languages</tspan>.<tspan class="key">Other</tspan>:</tspan><tspan>       </tspan><tspan class="value">JSON, YAML, Markdown, Bash, Helm, PoSH</tspan>
 <tspan x="866" y="200">. <tspan class="key">Interests</tspan>.<tspan class="key">Software</tspan>:</tspan><tspan>    </tspan><tspan class="value">Agentic Developement, loop engineering,</tspan>
@@ -75,7 +75,7 @@ text, tspan {white-space: pre;}
 <tspan x="866" y="320">. <tspan class="key">Interests</tspan>.<tspan class="key">Blog</tspan>:</tspan><tspan>        </tspan><a href="https://www.advancingengineering.dev/" target="_blank"><tspan class="value">www.advancingengineering.dev/</tspan></a>
 <tspan x="866" y="380">- Contact</tspan> --------------------------------------------------------
 <tspan x="866" y="410">. <tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:</tspan><tspan>        </tspan><a href="mailto:ben.m.newton+githubreadme@gmail.com" target="_blank"><tspan class="value">ben.m.newton+githubreadme@gmail.com</tspan></a>
-<tspan x="866" y="440">. <tspan class="key">Linnkedin</tspan>:</tspan><tspan>             </tspan><a href="https://www.linkedin.com/in/benmnewton/" target="_blank"><tspan class="value">www.linkedin.com/in/benmnewton/</tspan></a>
+<tspan x="866" y="440">. <tspan class="key">LinkedIn</tspan>:</tspan><tspan>              </tspan><a href="https://www.linkedin.com/in/benmnewton/" target="_blank"><tspan class="value">www.linkedin.com/in/benmnewton/</tspan></a>
 <tspan x="866" y="500">- GitHub and GitLab Stats</tspan> ----------------------------------------
 <tspan x="866" y="530">. <tspan class="key">Repos</tspan>.<tspan class="key">owned</tspan>:</tspan><tspan class="value">               156</tspan>
 <tspan x="866" y="560">. <tspan class="key">Repos</tspan>.<tspan class="key">contributed</tspan>:</tspan><tspan class="value">         964</tspan>
